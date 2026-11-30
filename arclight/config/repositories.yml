@@ -1539,6 +1539,21 @@ catorgfb:
     thumbnail_url: ""
     latitude: 34.0494156
     longitude: -118.2394707
+CaSfGGN:
+    name: "Golden Gate National Recreation Area"
+    description: "The Park Archives and Records Center contains over 5 million documents, photographic images, oral histories and maps that document all areas and facets of the history associated with Golden Gate National Recreation Area. These materials have been acquired through donation, transfer, as well as have been park created. Topics are heavy on the military&#x27;s presence at the Presidio and the surrounding fortifications (mostly from WWII forward); specific park sites like Alcatraz, Lands End; as well as significant events like the Panama-Pacific International Exposition, the Alcatraz Indian Occupation, or 1906 Earthquake and Fire. PARC also houses a large body of inactive park records that document the GGNRA&#x27;s projects, operations, and activities."
+    contact_html: |
+        <div class="al-repository-contact-phone">(415) 561-2807</div>
+        <div class="al-repository-contact-info"><a href="mailto:GOGA_Archives@nps.gov">GOGA_Archives@nps.gov</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.nps.gov/goga/learn/historyculture/collections.htm" class="offsite-link">Website</a></div>
+    location_html: |
+        <div class="al-repository-street-address-building">Park Archives and Records Center</div>
+        <div class="al-repository-street-address-address1">Presidio of San Francisco</div>
+        <div class="al-repository-street-address-address2">Bldg 667 McDowell Ave</div>
+        <div class="al-repository-street-address-city_state_zip_country">San Francisco, CA 94129, US</div>
+    thumbnail_url: ""
+    latitude: 37.801476
+    longitude: -122466335.0
 gtu:
     name: "Graduate Theological Union"
     description: "Special Collections and Archives support the curriculum and preserve the records of the Graduate Theological Union. The collections are dedicated to diverse religious dialogue, the Christian and wider religious intellectual heritage, the American religious experience in the West, and the ministries and missions of the Member Schools and Institutes of the GTU."
@@ -3960,11 +3975,14 @@ berkeley_arthist:
     longitude: -122.2593892
 berkeley_bancroft:
     name: "UC Berkeley, Bancroft Library"
-    description: "The Bancroft Library is the primary special collections library at the University of California, Berkeley. One of the largest and most heavily used libraries of manuscripts, rare books, and unique materials in the United States, Bancroft supports major research and instructional activities and plays a leading role in the development of the University&#x27;s research collections."
+    description: "The Bancroft Library is the primary special collections library at the University of California, Berkeley. Here you will find collection descriptions or finding aids to some of the library&#x27;s archival collections. The library maintains around 2,000 detailed finding aids in The Bancroft Library (finding aid repository). For collections described in brief catalog records, see The Bancroft Library (brief catalog records repository). See links above."
     contact_html: |
         <div class="al-repository-contact-phone">510-642-6481</div>
         <div class="al-repository-contact-info"><a href="mailto:bancref-library@berkeley.edu">bancref-library@berkeley.edu</a></div>
         <div class="al-repository-contact-info"><a href="http://bancroft.berkeley.edu/" class="offsite-link">Website</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.lib.berkeley.edu/visit" class="offsite-link">Plan a Visit</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.lib.berkeley.edu/monthly-calendar?nid=18231&amp;selected_date=2026-07-01&amp;uuid=1783653970681&amp;show_form=no" class="offsite-link">Hours + Closures</a></div>
+        <div class="al-repository-contact-info"><a href="https://oac-stg.cdlib.org/institutions/berkeley_bancroft_marc" class="offsite-link">UC Berkeley, Bancroft Library (brief catalog records repository)</a></div>
     location_html: |
         <div class="al-repository-street-address-address1">University of California, Berkeley, The Bancroft Library</div>
         <div class="al-repository-street-address-city_state_zip_country">Berkeley, CA 94720-6000, US</div>
@@ -3975,6 +3993,23 @@ berkeley_bancroft:
             request_mappings: Action=10&Form=31&Value=ead_url
     latitude: 37.8722534121
     longitude: -122.258825898
+berkeley_bancroft_marc:
+    name: "UC Berkeley, Bancroft Library (brief catalog records repository)"
+    description: "The Bancroft Library is the primary special collections library at the University of California, Berkeley. Here you will find brief collection records that The Bancroft does not have described in larger finding aids. These contain only the highest-level summary data. To request material from collections with records in this repository, you will need to record the call number and go to UC Library Search - linked above. For collections described in detailed finding aids, see The Bancroft Library (finding aid repository) - linked above."
+    contact_html: |
+        <div class="al-repository-contact-phone">510-642-6481</div>
+        <div class="al-repository-contact-info"><a href="mailto:bancref-library@berkeley.edu">bancref-library@berkeley.edu</a></div>
+        <div class="al-repository-contact-info"><a href="http://bancroft.berkeley.edu/" class="offsite-link">Website</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.lib.berkeley.edu/visit" class="offsite-link">Plan a Visit</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.lib.berkeley.edu/" class="offsite-link">Request from Brief Records via UC Library Search</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.lib.berkeley.edu/monthly-calendar?nid=18231&amp;selected_date=2026-07-01&amp;uuid=1783653970681&amp;show_form=no" class="offsite-link">Hours + Closures</a></div>
+        <div class="al-repository-contact-info"><a href="https://oac-stg.cdlib.org/institutions/berkeley_bancroft" class="offsite-link">UC Berkeley, Bancroft Library (finding aid repository)</a></div>
+    location_html: |
+        <div class="al-repository-street-address-address1">University of California, Berkeley, The Bancroft Library</div>
+        <div class="al-repository-street-address-city_state_zip_country">Berkeley, CA 94720-6000, US</div>
+    thumbnail_url: ""
+    latitude: None
+    longitude: None
 bampfa:
     name: "UC Berkeley, Berkeley Art Museum and Pacific Film Archive"
     description: "The Berkeley Art Museum and Pacific Film Archive’s distinguished collections are characterized by artistic excellence and innovation, intellectual exploration, and social commentary. With more than 20,000 works of art and 14,000 films and videos, BAMPFA’s collection is one of the largest and most comprehensive of any American university museum."
