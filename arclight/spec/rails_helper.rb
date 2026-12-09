@@ -1,6 +1,22 @@
 # This file is copied to spec/ when you run 'rails generate rspec:install'
 require 'spec_helper'
 
+require 'simplecov'
+SimpleCov.start do
+  root File.expand_path('..', __dir__)
+  coverage_dir 'coverage'
+  enable_coverage :branch
+  cover 'app/**/*.rb'
+  skip 'spec/'
+  skip 'vendor/'
+  skip 'app/channels/'
+  skip 'app/helpers/contact_form_helper.rb'
+  skip 'app/helpers/errors_helper.rb'
+  skip 'app/helpers/oac_helper.rb'
+  skip 'app/helpers/static_pages_helper.rb'
+  skip 'app/jobs/application_job.rb'
+end
+
 ENV['RAILS_ENV'] ||= 'test'
 require_relative '../config/environment'
 # Prevent database truncation if the environment is production
@@ -11,6 +27,7 @@ abort("The Rails environment is running in production mode!") if Rails.env.produ
 require 'rspec/rails'
 require 'webmock/rspec'
 require 'view_component/test_helpers'
+require 'pry'
 
 WebMock.disable_net_connect!(allow_localhost: true)
 

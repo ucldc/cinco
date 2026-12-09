@@ -436,6 +436,7 @@ GEM
       rexml (~> 3.2, >= 3.2.5)
       rubyzip (>= 1.2.2, < 3.0)
       websocket (~> 1.0)
+    simplecov (1.3.2)
     slop (4.10.1)
     solid_cache (1.0.7)
       activejob (>= 7.2)
@@ -566,6 +567,7 @@ DEPENDENCIES
   rubocop-rspec
   sassc-rails (~> 2.1)
   selenium-webdriver
+  simplecov
   solid_cache (~> 1.0)
   solr_wrapper (>= 0.3)
   sprockets-rails
