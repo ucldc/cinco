@@ -1,12 +1,9 @@
 AWSTemplateFormatVersion: "2010-09-09"
 Description: CloudWatch Alarms for ECS Service, plus optional RDS alarms.
-  The alarms trigger the given lambda function.
+  Alarms trigger the Escalope lambda function
 Parameters:
   Namespace:
     Description: The namespace for the alarms
-    Type: String
-  EscalopeService:
-    Description: The service as registered with Escalope
     Type: String
   ECSServiceName:
     Description: The name of the ECS service to monitor
@@ -16,6 +13,9 @@ Parameters:
     Type: String
   LambdaFunctionArn:
     Description: The ARN of the lambda function to call when alarms are triggered
+    Type: String
+  EscalopeService:
+    Description: The service as registered with Escalope
     Type: String
 
 Resources:
