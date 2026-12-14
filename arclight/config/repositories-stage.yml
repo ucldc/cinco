@@ -6333,7 +6333,7 @@ ucla_mss:
     name: "UCLA, Library Special Collections, Charles E. Young Research Library"
     description: ""
     contact_html: |
-        <div class="al-repository-contact-phone">(310) 825-4988 </div>
+        <div class="al-repository-contact-phone">(310) 825-4988</div>
         <div class="al-repository-contact-info"><a href="mailto:AskLSC@library.ucla.edu">AskLSC@library.ucla.edu</a></div>
         <div class="al-repository-contact-info"><a href="https://www.library.ucla.edu/visit/locations/library-special-collections/" class="offsite-link">Website</a></div>
     location_html: |
@@ -6343,8 +6343,8 @@ ucla_mss:
     thumbnail_url: ""
     request_types:
         aeon_web_ead:
-            request_url: http://webservices.library.ucla.edu/aeon/oaclinker
-            request_mappings: ark=ead_url
+            request_url: https://ucla.libanswers.com/lsc/faq/383029
+            request_mappings: ead_url
     latitude: 34.0749147815
     longitude: -118.441586494
 ucla_biomed:
