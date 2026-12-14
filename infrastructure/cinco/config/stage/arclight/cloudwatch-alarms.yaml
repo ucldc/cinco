@@ -16,3 +16,5 @@ sceptre_user_data:
   fivexx_alarm:
     target_group_full_name: !stack_output_external cinco-stage-arclight-app::TargetGroupFullName
     load_balancer_full_name: !stack_output_external cinco-stage-arclight-app::LoadBalancerFullName
+    period: 300
+    threshold: 60
