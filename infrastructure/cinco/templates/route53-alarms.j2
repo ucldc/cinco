@@ -1,5 +1,5 @@
 AWSTemplateFormatVersion: "2010-09-09"
-Description: Route53 healthcheck and alarm
+Description: Route53 healthcheck and alarm, which triggers the Escalope Lambda function.
 Parameters:
   Namespace:
     Description: The base name used for this stack
@@ -7,10 +7,15 @@ Parameters:
   DomainName:
     Description: The domain for which to perform the healthcheck
     Type: String
-  LambdaFunctionArn:
+  EscalopeLambdaFunctionArn:
     Description: The Lambda function ARN to trigger
     Type: String
-
+  EscalopeService:
+    Description: The service as configured in escalope
+    Type: String
+  EscalopeHost:
+    Description: The host as configured in escalope
+    Type: String
 Resources:
   ##
   ## Route 53 Healthcheck Alarm - cloudwatch alarms are only triggered if the
@@ -34,10 +39,11 @@ Resources:
     Properties:
       AlarmName: !Sub ${Namespace}-route53-healthcheck
       AlarmDescription: !Sub "Site cannot be reached: https://${DomainName}"
+      AlarmDescription: !Sub '{"host": "${EscalopeHost}", "service": "${EscalopeService}", "description": "Site cannot be reached: https://${DomainName}"}'
       AlarmActions:
-        - !Ref LambdaFunctionArn
+        - !Ref EscalopeLambdaFunctionArn
       OKActions:
-        - !Ref LambdaFunctionArn
+        - !Ref EscalopeLambdaFunctionArn
       MetricName: HealthCheckStatus
       Namespace: AWS/Route53
       Statistic: Average

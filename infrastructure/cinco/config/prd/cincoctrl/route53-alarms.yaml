@@ -1,9 +1,11 @@
 # Route 53 requires us to create associated alarms in us-east-1
 region: us-east-1
 template:
-  path: route53-slack-alarms.j2
+  path: route53-alarms.j2
   type: file
 parameters:
-  Namespace: cincoctrl-prd
+  Namespace: pad-cinco-ctrl-prd
   DomainName: dashboard.oac.cdlib.org
-  LambdaFunctionArn: !stack_output_external cinco-alarms-lambda-us-east-1::LambdaSlackFunctionArn
+  EscalopeLambdaFunctionArn: {{ var.ESCALOPE_LAMBDA_ARN_US_EAST_1 }}
+  EscalopeService: pad-cinco
+  EscalopeHost: pad-cinco-ctrl-prd
