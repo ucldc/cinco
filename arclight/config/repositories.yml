@@ -402,8 +402,8 @@ csl_chr:
     description: "The California State Library&#x27;s California History Section holds a major collection of documents from and about California&#x27;s rich history. The documents range from books, maps, newspapers, and periodicals, to pictorial materials (including daguerreotypes, lithographs, stereographs, and paintings) and ephemera (such as posters, programs, pamphlets, and sheet music)."
     contact_html: |
         <div class="al-repository-contact-phone">(916) 654-0176</div>
-        <div class="al-repository-contact-info"><a href="mailto:cslcal@library.ca.gov">cslcal@library.ca.gov</a></div>
         <div class="al-repository-contact-info"><a href="http://www.library.ca.gov/" class="offsite-link">Website</a></div>
+        <div class="al-repository-contact-info"><a href="https://libraryca.libanswers.com/form" class="offsite-link">Ask a Librarian</a></div>
     location_html: |
         <div class="al-repository-street-address-address1">900 N Street, Room 200, P.O. Box 942837</div>
         <div class="al-repository-street-address-city_state_zip_country">Sacramento, CA 94237-0001, US</div>
@@ -3973,8 +3973,25 @@ berkeley_arthist:
     thumbnail_url: ""
     latitude: 37.872101
     longitude: -122.2593892
+berkeley_bancroft_marc:
+    name: "UC Berkeley, Bancroft Library (brief catalog records repository)"
+    description: "The Bancroft Library is the primary special collections library at the University of California, Berkeley. Here you will find brief collection records that The Bancroft does not have described in larger finding aids. These contain only the highest-level summary data. To request material from collections with records in this repository, you will need to record the call number and go to UC Library Search - linked above. For collections described in detailed finding aids, see The Bancroft Library (finding aid repository) - linked above."
+    contact_html: |
+        <div class="al-repository-contact-phone">510-642-6481</div>
+        <div class="al-repository-contact-info"><a href="mailto:bancref-library@berkeley.edu">bancref-library@berkeley.edu</a></div>
+        <div class="al-repository-contact-info"><a href="http://bancroft.berkeley.edu/" class="offsite-link">Website</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.lib.berkeley.edu/visit" class="offsite-link">Plan a Visit</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.lib.berkeley.edu/" class="offsite-link">Request from Brief Records via UC Library Search</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.lib.berkeley.edu/monthly-calendar?nid=18231&amp;selected_date=2026-07-01&amp;uuid=1783653970681&amp;show_form=no" class="offsite-link">Hours + Closures</a></div>
+        <div class="al-repository-contact-info"><a href="https://oac-stg.cdlib.org/institutions/berkeley_bancroft" class="offsite-link">UC Berkeley, Bancroft Library (finding aid repository)</a></div>
+    location_html: |
+        <div class="al-repository-street-address-address1">University of California, Berkeley, The Bancroft Library</div>
+        <div class="al-repository-street-address-city_state_zip_country">Berkeley, CA 94720-6000, US</div>
+    thumbnail_url: ""
+    latitude: None
+    longitude: None
 berkeley_bancroft:
-    name: "UC Berkeley, Bancroft Library"
+    name: "UC Berkeley, Bancroft Library (finding aid repository)"
     description: "The Bancroft Library is the primary special collections library at the University of California, Berkeley. Here you will find collection descriptions or finding aids to some of the library&#x27;s archival collections. The library maintains around 2,000 detailed finding aids in The Bancroft Library (finding aid repository). For collections described in brief catalog records, see The Bancroft Library (brief catalog records repository). See links above."
     contact_html: |
         <div class="al-repository-contact-phone">510-642-6481</div>
@@ -3993,23 +4010,6 @@ berkeley_bancroft:
             request_mappings: Action=10&Form=31&Value=ead_url
     latitude: 37.8722534121
     longitude: -122.258825898
-berkeley_bancroft_marc:
-    name: "UC Berkeley, Bancroft Library (brief catalog records repository)"
-    description: "The Bancroft Library is the primary special collections library at the University of California, Berkeley. Here you will find brief collection records that The Bancroft does not have described in larger finding aids. These contain only the highest-level summary data. To request material from collections with records in this repository, you will need to record the call number and go to UC Library Search - linked above. For collections described in detailed finding aids, see The Bancroft Library (finding aid repository) - linked above."
-    contact_html: |
-        <div class="al-repository-contact-phone">510-642-6481</div>
-        <div class="al-repository-contact-info"><a href="mailto:bancref-library@berkeley.edu">bancref-library@berkeley.edu</a></div>
-        <div class="al-repository-contact-info"><a href="http://bancroft.berkeley.edu/" class="offsite-link">Website</a></div>
-        <div class="al-repository-contact-info"><a href="https://www.lib.berkeley.edu/visit" class="offsite-link">Plan a Visit</a></div>
-        <div class="al-repository-contact-info"><a href="https://www.lib.berkeley.edu/" class="offsite-link">Request from Brief Records via UC Library Search</a></div>
-        <div class="al-repository-contact-info"><a href="https://www.lib.berkeley.edu/monthly-calendar?nid=18231&amp;selected_date=2026-07-01&amp;uuid=1783653970681&amp;show_form=no" class="offsite-link">Hours + Closures</a></div>
-        <div class="al-repository-contact-info"><a href="https://oac-stg.cdlib.org/institutions/berkeley_bancroft" class="offsite-link">UC Berkeley, Bancroft Library (finding aid repository)</a></div>
-    location_html: |
-        <div class="al-repository-street-address-address1">University of California, Berkeley, The Bancroft Library</div>
-        <div class="al-repository-street-address-city_state_zip_country">Berkeley, CA 94720-6000, US</div>
-    thumbnail_url: ""
-    latitude: None
-    longitude: None
 bampfa:
     name: "UC Berkeley, Berkeley Art Museum and Pacific Film Archive"
     description: "The Berkeley Art Museum and Pacific Film Archive’s distinguished collections are characterized by artistic excellence and innovation, intellectual exploration, and social commentary. With more than 20,000 works of art and 14,000 films and videos, BAMPFA’s collection is one of the largest and most comprehensive of any American university museum."
@@ -4495,18 +4495,14 @@ ucla_cohr:
     name: "UCLA, Library Special Collections, Center for Oral History Research"
     description: "UCLA’s Center for Oral History Research collects oral history interviews related primarily to the history of Southern California and the Los Angeles metropolitan region."
     contact_html: |
-        <div class="al-repository-contact-phone">(310) 206-2454 </div>
+        <div class="al-repository-contact-phone">(310) 206-2454</div>
         <div class="al-repository-contact-info"><a href="mailto:oral-history@library.ucla.edu">oral-history@library.ucla.edu</a></div>
         <div class="al-repository-contact-info"><a href="http://oralhistory.library.ucla.edu/" class="offsite-link">Website</a></div>
     location_html: |
         <div class="al-repository-street-address-address1">11717 Charles E. Young Research Library</div>
-        <div class="al-repository-street-address-address2">Box 951575 </div>
+        <div class="al-repository-street-address-address2">Box 951575</div>
         <div class="al-repository-street-address-city_state_zip_country">Los Angeles, CA 90095-1575, US</div>
     thumbnail_url: ""
-    request_types:
-        aeon_web_ead:
-            request_url: http://webservices.library.ucla.edu/aeon/oaclinker
-            request_mappings: ark=ead_url
     latitude: 34.070264
     longitude: -118.4440562
 ucla_mss:
@@ -4521,10 +4517,6 @@ ucla_mss:
         <div class="al-repository-street-address-address2">Box 951575</div>
         <div class="al-repository-street-address-city_state_zip_country">Los Angeles, CA 90095-1575, US</div>
     thumbnail_url: ""
-    request_types:
-        aeon_web_ead:
-            request_url: http://webservices.library.ucla.edu/aeon/oaclinker
-            request_mappings: ark=ead_url
     latitude: 34.0749147815
     longitude: -118.441586494
 ucla_biomed:
@@ -4535,14 +4527,10 @@ ucla_biomed:
         <div class="al-repository-contact-info"><a href="mailto:AskLSC@library.ucla.edu">AskLSC@library.ucla.edu</a></div>
         <div class="al-repository-contact-info"><a href="https://www.library.ucla.edu/visit/locations/library-special-collections/" class="offsite-link">Website</a></div>
     location_html: |
-        <div class="al-repository-street-address-address1">Louise M. Darling Biomedical Library </div>
+        <div class="al-repository-street-address-address1">Louise M. Darling Biomedical Library</div>
         <div class="al-repository-street-address-address2">12-077 Center for Health Sciences, Box 951798</div>
         <div class="al-repository-street-address-city_state_zip_country">Los Angeles, CA 90095-1798, US</div>
     thumbnail_url: ""
-    request_types:
-        aeon_web_ead:
-            request_url: http://webservices.library.ucla.edu/aeon/oaclinker
-            request_mappings: ark=ead_url
     latitude: 34.0666641375
     longitude: -118.442829698
 ucla_pasc:
@@ -4553,14 +4541,10 @@ ucla_pasc:
         <div class="al-repository-contact-info"><a href="mailto:AskLSC@library.ucla.edu">AskLSC@library.ucla.edu</a></div>
         <div class="al-repository-contact-info"><a href="https://www.library.ucla.edu/visit/locations/library-special-collections/" class="offsite-link">Website</a></div>
     location_html: |
-        <div class="al-repository-street-address-address1">A1713 Charles E. Young Research Library </div>
-        <div class="al-repository-street-address-address2">Box 951575 </div>
+        <div class="al-repository-street-address-address1">A1713 Charles E. Young Research Library</div>
+        <div class="al-repository-street-address-address2">Box 951575</div>
         <div class="al-repository-street-address-city_state_zip_country">Los Angeles, CA 90095-1575, US</div>
     thumbnail_url: ""
-    request_types:
-        aeon_web_ead:
-            request_url: http://webservices.library.ucla.edu/aeon/oaclinker
-            request_mappings: ark=ead_url
     latitude: 34.0749147815
     longitude: -118.441586494
 ucla_uarc:
@@ -4575,10 +4559,6 @@ ucla_uarc:
         <div class="al-repository-street-address-address2">Box 951575</div>
         <div class="al-repository-street-address-city_state_zip_country">Los Angeles, CA 90095-1575, US</div>
     thumbnail_url: ""
-    request_types:
-        aeon_web_ead:
-            request_url: http://webservices.library.ucla.edu/aeon/oaclinker
-            request_mappings: ark=ead_url
     latitude: 34.0750214225
     longitude: -118.441425562
 fowler:
@@ -4772,10 +4752,10 @@ ucsf_fishl:
     name: "UC San Francisco, Library, UCSF Medical Center at Mount Zion Archives"
     description: "Mount Zion Hospital was established in 1887 by the San Francisco Jewish community as a non-profit hospital. During the flu epidemic of 1918, the hospital treated 100-plus patients a day, and in the 1940s, it provided care to thousands of Jewish refugees. In 1976, the hospital opened the first alternative birth center in San Francisco, and 10 years later opened the city’s first hospital-based comprehensive women’s health center. Mount Zion Hospital began its association with the University of California in the late 1920s, when its medical services expanded significantly and it became a teaching hospital affiliated with UC Medical School (later named UCSF School of Medicine). UCSF acquired the hospital in 1990 and developed the facility over the next few years into a second major clinical site, with an emphasis on outpatient care, under the name UCSF Medical Center at Mount Zion. The UCSF Mount Zion campus serves as an innovative hub of specialized outpatient clinics, surgery, services and comprehensive cancer care."
     contact_html: |
-        <div class="al-repository-contact-info"><a href="mailto:libraryasc@ucsf.edu">libraryasc@ucsf.edu</a></div>
         <div class="al-repository-contact-info"><a href="https://www.library.ucsf.edu/archives/" class="offsite-link">Website</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.library.ucsf.edu/archives/ask-an-archivist/" class="offsite-link">Contact an archivist</a></div>
     location_html: |
-        <div class="al-repository-street-address-address1">Archives &amp; Special Collections</div>
+        <div class="al-repository-street-address-address1">UCSF Library, Archives &amp; Special Collections</div>
         <div class="al-repository-street-address-address2">530 Parnassus Avenue</div>
         <div class="al-repository-street-address-city_state_zip_country">San Francisco, CA 94143-0840, US</div>
     thumbnail_url: ""
@@ -4789,10 +4769,11 @@ ucsf_spcoll:
     name: "UC San Francisco, Special Collections"
     description: "The UCSF Special Collections contains manuscripts (primarily modern) and papers of individuals; historical records of UCSF hospitals; administrative records of regional health institutions; photographs and slides; motion picture films and videotapes; oral histories; pamphlets and born-digital materials. The Manuscript Collection exists to complement the official holdings of institutional records housed in the Archives. While the collection is not strictly restricted by subject, these materials will usually encompass the following broad subject matter: the practice and science of medicine; biomedical research; healthcare delivery, economics, and administration; health professions education; operations and history of UCSF, its schools, program, and affiliated partners as appropriate; alumni collections including club memorabilia, diaries, photographs, reunion books and scrapbooks. UCSF has the preeminent collection documenting the history of HIV/AIDS epidemic that was started through the UCSF AIDS History Project in 1987 and has been growing even since. The Biotechnology Archives document the leadership of scientists and corporations in the Bay Area in the development and growth of biotechnology. The East Asian Collection is especially strong in works related to the history of Western medicine in Japan from the middle of the 16th century to 1900. It also holds books and journals related to the history of medical societies and medical and pharmacy schools in Japan. Other areas of strength include traditional Chinese medicine, Buddhist medicine, obstetrics and gynecology, and acupuncture. The Japanese Woodblock Print Collection consists of 400 prints and 100 scrolls, dating from 16th to the 20th century."
     contact_html: |
-        <div class="al-repository-contact-info"><a href="mailto:libraryasc@ucsf.edu">libraryasc@ucsf.edu</a></div>
         <div class="al-repository-contact-info"><a href="https://www.library.ucsf.edu/archives/" class="offsite-link">Website</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.library.ucsf.edu/archives/ask-an-archivist/" class="offsite-link">Contact an archivist</a></div>
     location_html: |
-        <div class="al-repository-street-address-address1">UCSF Library &amp; CKM Archives and Special Collections, 530 Parnassus Avenue</div>
+        <div class="al-repository-street-address-address1">UCSF Library, Archives &amp; Special Collections</div>
+        <div class="al-repository-street-address-address2">530 Parnassus Avenue</div>
         <div class="al-repository-street-address-city_state_zip_country">San Francisco, CA 94143-0840, US</div>
     thumbnail_url: ""
     request_types:
@@ -4805,10 +4786,11 @@ ucsf_tcarc:
     name: "UC San Francisco, Tobacco Control Archives"
     description: "The Tobacco Control Archives is one of the few places around the country that collects organizational records of government agencies and activist groups, as well as papers of individuals active in tobacco control."
     contact_html: |
-        <div class="al-repository-contact-info"><a href="mailto:libraryasc@ucsf.edu">libraryasc@ucsf.edu</a></div>
         <div class="al-repository-contact-info"><a href="https://www.library.ucsf.edu/archives/tobacco/" class="offsite-link">Website</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.library.ucsf.edu/archives/ask-an-archivist/" class="offsite-link">Contact an archivist</a></div>
     location_html: |
-        <div class="al-repository-street-address-address1">UCSF Library &amp; CKM Archives and Special Collections, 530 Parnassus Avenue</div>
+        <div class="al-repository-street-address-address1">UCSF Library, Archives &amp; Special Collections</div>
+        <div class="al-repository-street-address-address2">530 Parnassus Avenue</div>
         <div class="al-repository-street-address-city_state_zip_country">San Francisco, CA 94143-0840, US</div>
     thumbnail_url: ""
     request_types:
@@ -4817,14 +4799,27 @@ ucsf_tcarc:
             request_mappings: Action=10&Form=31&Value=ead_url
     latitude: 37.7632894222
     longitude: -122.459272742
+CsfU-MF:
+    name: "UC San Francisco, UCSF Regional Campus at Fresno"
+    description: "Established in 1975, UCSF Fresno was created as a graduate medical education campus of the UCSF School of Medicine, with support from the state Legislature and the Veterans Administration to address the severe physician shortage in California’s San Joaquin Valley.   Today, UCSF Fresno is the largest academic physician-training program between Sacramento and San Francisco to the north and Los Angeles to the south. Each year, we train about 300 physicians and 300 rotating medical students, including students in the UCSF San Joaquin Valley Program in Medical Education.  Our focus is on improving health in the San Joaquin Valley and Central California through teaching, patient care, research, and community partnerships."
+    contact_html: |
+        <div class="al-repository-contact-phone">(559) 499-6400</div>
+        <div class="al-repository-contact-info"><a href="https://fresno.ucsf.edu" class="offsite-link">Website</a></div>
+    location_html: |
+        <div class="al-repository-street-address-address1">155 N. Fresno Street</div>
+        <div class="al-repository-street-address-city_state_zip_country">Fresno, CA 93701, US</div>
+    thumbnail_url: ""
+    latitude: 36.744121
+    longitude: -119782019.0
 ucsf_uarc:
     name: "UC San Francisco, University Archives"
     description: "The UCSF Archives were formally established in 1963 when UC President Clark Kerr mandated the creation of both a records management and an archives program in the University. The Archives serve as the official repository for the preservation of selected records, printed and born-digital materials, and realia generated by or about the UCSF, including all four schools (Dentistry, Medicine, Nursing, and Pharmacy), the Graduate Division, and the UCSF Medical Center."
     contact_html: |
-        <div class="al-repository-contact-info"><a href="mailto:libraryasc@ucsf.edu">libraryasc@ucsf.edu</a></div>
         <div class="al-repository-contact-info"><a href="https://www.library.ucsf.edu/archives/" class="offsite-link">Website</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.library.ucsf.edu/archives/ask-an-archivist/" class="offsite-link">Contact an archivist</a></div>
     location_html: |
-        <div class="al-repository-street-address-address1">UCSF Library &amp; CKM Archives and Special Collections, 530 Parnassus Avenue</div>
+        <div class="al-repository-street-address-address1">UCSF Library, Archives &amp; Special Collections</div>
+        <div class="al-repository-street-address-address2">530 Parnassus Avenue</div>
         <div class="al-repository-street-address-city_state_zip_country">San Francisco, CA 94143-0840, US</div>
     thumbnail_url: ""
     request_types:
@@ -4838,10 +4833,11 @@ ucsf_bbml:
     description: ""
     contact_html: |
         <div class="al-repository-contact-phone">(415) 476-8112</div>
-        <div class="al-repository-contact-info"><a href="mailto:libraryarchives@ucsf.edu">libraryarchives@ucsf.edu</a></div>
         <div class="al-repository-contact-info"><a href="https://www.library.ucsf.edu/archives/" class="offsite-link">Website</a></div>
+        <div class="al-repository-contact-info"><a href="https://www.library.ucsf.edu/archives/ask-an-archivist/" class="offsite-link">Contact an archivist</a></div>
     location_html: |
-        <div class="al-repository-street-address-address1">UCSF Library &amp; CKM Archives and Special Collections, 530 Parnassus Avenue</div>
+        <div class="al-repository-street-address-address1">UCSF Library, Archives &amp; Special Collections</div>
+        <div class="al-repository-street-address-address2">530 Parnassus Avenue</div>
         <div class="al-repository-street-address-city_state_zip_country">San Francisco, CA 94143-0840, US</div>
     thumbnail_url: ""
     request_types:
